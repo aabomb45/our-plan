@@ -1,0 +1,2 @@
+# our-plan
+private notes
